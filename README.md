@@ -168,8 +168,9 @@ A collection of sketch based applications.
 
 | Paper | Source | Code/Project Link  |
 | --- | --- | --- |
-| [DoodleAssist: Progressive Interactive Line Art Generation with Latent Distribution Alignment](https://ieeexplore.ieee.org/abstract/document/11216020) | TVCG 2025 | [[code]](https://github.com/MarkMoHR/DoodleAssist) |
 | [AniFaceDrawing: Anime Portrait Exploration during Your Sketching](https://arxiv.org/abs/2306.07476) | SIGGRAPH 2023 | [[project]](http://www.jaist.ac.jp/~xie/AniFaceDrawing.html) |
+| [DoodleAssist: Progressive Interactive Line Art Generation with Latent Distribution Alignment](https://ieeexplore.ieee.org/abstract/document/11216020) | TVCG 2025 | [[code]](https://github.com/MarkMoHR/DoodleAssist) |
+| [Structure–Color Disentangled Anime Hair Synthesis via Flow Line](https://dl.acm.org/doi/10.1145/3829340.3842227) | SIGGRAPH Asia 2026 | [[code]](https://github.com/zty0304/FlowLines) |
 
 - Video Editing
 
@@ -700,7 +701,7 @@ A collection of sketch based applications.
   </tr>
 
   <tr>
-    <td rowspan="7"><strong>Vector</strong></td>
+    <td rowspan="8"><strong>Vector</strong></td>
     <td> <a href="https://proceedings.neurips.cc/paper/2021/hash/cdf1035c34ec380218a8cc9a43d438f9-Abstract.html">Recognizing Vector Graphics without Rasterization</a> </td> 
     <td> NeurIPS 2021 </td> 
     <td> <a href="https://github.com/microsoft/YOLaT-VectorGraphicsRecognition">[code]</a> </td>
@@ -734,6 +735,11 @@ A collection of sketch based applications.
     <td> <a href="https://iccvm.org/2026/files/papers/297.pdf">CADSpotting: Robust Panoptic Symbol Spotting on Large-Scale CAD Drawings</a> </td> 
     <td> CVM 2026 </td> 
     <td>  </td>
+  </tr>
+  <tr>
+    <td> <a href="https://dl.acm.org/doi/10.1145/3842584">TempFit: Panoptic Symbol Spotting via Template Fitting</a> </td> 
+    <td> SIGGRAPH Asia 2026 </td> 
+    <td> <a href="https://github.com/Daisy-1227/TempFit">[code]</a> <a href="https://tempfit-project.github.io/">[webpage]</a> </td>
   </tr>
   
 </table>
