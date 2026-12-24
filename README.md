@@ -821,6 +821,7 @@ A collection of sketch based applications.
 | [Do Generalised Classifiers really work on Human Drawn Sketches?](https://arxiv.org/abs/2407.03893) | ECCV 2024 |  | Pixel-level |  |
 | [SketchFusion: Learning Universal Sketch Features through Fusing Foundation Models](https://arxiv.org/abs/2503.14129) | CVPR 2025 | [[webpage]](https://subhadeepkoley.github.io/SketchFusion/) | Pixel-level | sketch retrieval, recognition, segmentation,  correspondence learning  |
 | [Modeling the Visual Ambiguity of Human Sketches](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_Modeling_the_Visual_Ambiguity_of_Human_Sketches_CVPR_2026_paper.pdf) | CVPR 2026 |  | Pixel-level | SBIR |
+| [Stroke-JEPA: Sketching the World One Stroke at a Time](https://arxiv.org/abs/2612.18513) | arxiv 26.12 | [[webpage]](https://chaitron.github.io/Stroke-JEPA-project/) | stroke-level |  |
 
 ## 16. Sketch and Visual Correspondence
 
